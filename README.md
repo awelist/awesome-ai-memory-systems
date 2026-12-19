@@ -67,6 +67,7 @@ Systems focused on storing user-specific context and preferences.
 - [Zep](https://github.com/getzep/zep) — Long-term memory store for conversational AI applications.
 - [Rewind](https://www.rewind.ai/) — Personal memory system capturing user activity and context.
 - [Supermemory](https://github.com/supermemoryai/supermemory) — Personal AI memory infrastructure.
+- [MemHelix](https://github.com/nazeeh111/memhelix) - Local-first long-term memory engine for AI agents with structured decay, provenance tracking, and contradiction resolution.
 
 ## Evaluation & Observability
 
