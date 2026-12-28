@@ -64,6 +64,7 @@ Tools and approaches for managing prompt context and memory limits.
 Systems focused on storing user-specific context and preferences.
 
 - [Mem0](https://github.com/mem0ai/mem0) — Lightweight memory layer for personalization in AI agents.
+- [QuoteMem](https://github.com/QuoteMem/QuoteMem) — Self-hosted memory service that lets agents recall user preferences with the original quotes and inspect earlier versions.
 - [Zep](https://github.com/getzep/zep) — Long-term memory store for conversational AI applications.
 - [Rewind](https://www.rewind.ai/) — Personal memory system capturing user activity and context.
 - [Supermemory](https://github.com/supermemoryai/supermemory) — Personal AI memory infrastructure.
